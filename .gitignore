@@ -1,12 +1,30 @@
-# Ignore virtual environments anywhere
-env/
-venv/
-.venv/
+# Environment variables
+.env
+.env.*
+!.env.example
 
-# Ignore Python cache folders anywhere
+# Node
+node_modules/
+
+# Python
 __pycache__/
-
-# Ignore compiled Python files
 *.pyc
 *.pyo
 *.pyd
+venv/
+.envvenv/
+
+# Python tooling (optional but recommended)
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
